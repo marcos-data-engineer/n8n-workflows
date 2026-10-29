@@ -28,7 +28,7 @@ Coleção de workflows reutilizáveis e pipelines de automação para o **n8n (S
 n8n-workflows/
 ├── workflows/
 │   └── ia-local/
-│       └── workflow-geracao-codigo-qwen2.5.json  # Geração e análise de código local via Ollama
+│       └── fatorial-qwen.json  # Geração e análise de código local via Ollama
 ├── .gitignore
 └── README.md
 
