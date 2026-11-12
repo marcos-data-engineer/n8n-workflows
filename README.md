@@ -82,7 +82,7 @@ Marcos Vasconcellos de Andrade
 
 Senior Linux Infrastructure, Automation & Data Architecture Specialist
 
-Blog: Data Architecture & AI Insights - https://marcos-data-engineer.github.io/blog/
+Blog: Arquitetura de Dados & IA - https://marcos-data-engineer.github.io/blog/
 
 LinkedIn: linkedin.com/in/marcos-vasconcellos-de-andrade-098b07297
 
